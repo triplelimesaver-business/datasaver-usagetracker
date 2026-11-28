@@ -1,8 +1,7 @@
 # Privacy Policy for Data Saver
 
 **Last updated:** November 28, 2026  
-**App Name:** Data Saver (by Triple Lime Saver)  
-**Package Name:** `com.triplelimesaver.datasaver`  
+**App Name:** Data Saver: Usage Tracker (by Triple Lime Saver)  
 **Contact:** [support@triplelimesaver.co.uk](mailto:support@triplelimesaver.co.uk)
 
 Triple Lime Saver ("we", "our", or "us") built **Data Saver** as an ad-supported mobile utility app with an optional one-time Premium upgrade. This Privacy Policy explains what information the app accesses on your device, what stays strictly local, and how third-party services (Google AdMob and Google Play Billing) operate when you use the app.
